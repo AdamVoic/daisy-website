@@ -1,0 +1,6 @@
+{
+  "name": "Daisy šunų kirpykla",
+  "description": "Šunų kirpykla Kaune – profesionalus šunų kirpimas, maudymas, higieninis kirpimas ir kailio priežiūra jaukioje aplinkoje. Gričiupio g. 3, Kaunas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
